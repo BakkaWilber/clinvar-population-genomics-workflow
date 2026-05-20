@@ -1,0 +1,23 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/**/*.gz
+data/**/*.vcf
+data/**/*.bcf
+data/**/*.tbi
+# Reference genome / liftover
+data/reference/
+data/liftover/
+*.fa
+*.fa.gz
+*.fai
+*.chain.gz
+*.xlsx
+
+# Intermediate VCF outputs
+results/*matches*
+results/all_candidate_matches*
+
+# Optional OS clutter
+.DS_Store
