@@ -343,31 +343,64 @@ For each exact matched variant × population:
 - AF (allele frequency)
 
 ### Key findings
-Most candidate variants were absent or extremely rare across both African and European comparison populations.
 
-Rare / near-absent variants included:
+A total of **57 ClinVar candidate variants** associated with innate immune deficiency and related infectious susceptibility genes were successfully harmonized from GRCh38 to GRCh37 for population database interrogation.
 
-- IRAK4
-- TLR1
-- TICAM1
+Population recovery audit showed:
+
+- **57/57 variants successfully mapped during liftover**
+- **8 variants showed positional overlap in 1000 Genomes**
+- **7 variants achieved exact chromosome + position + REF/ALT matching**
+- **1 variant showed positional overlap but allele representation mismatch**
+- **49 variants were not recovered in exact 1000 Genomes matching**
+- **51 variants lacked gnomAD African/European frequency annotations**
+
+These findings suggest that many candidate variants are extremely rare in public population datasets, though some non-recoveries may reflect technical representation differences for complex variants rather than confirmed biological absence.
+
+#### Rare or minimally observed variants
+
+Several variants in genes including:
+
+- **IRAK4**
+- **MYD88**
+- **TLR1**
+- **TICAM1**
+
+showed either:
+
+- no population representation
+- extremely low gnomAD allele frequencies
+- absence from selected 1000 Genomes African and European populations
 
 These are more consistent with rare immunodeficiency-associated variants.
 
-However, several TLR2 variants demonstrated substantially higher frequencies:
+#### Common population variants identified
 
-#### TLR2 chr4:154624656 (T>C)
+Some variants classified in ClinVar as pathogenic or conflicting were found at appreciable population frequencies.
+
+**TLR2 chr4:154624656 (T>C)**
+
 Approximate allele frequencies:
 
 African populations:
-- 0.61–0.70
+- YRI: 0.62
+- LWK: 0.70
+- GWD: 0.68
+- ESN: 0.61
+- MSL: 0.62
 
 European populations:
-- 0.41–0.46
+- CEU: 0.46
+- GBR: 0.41
 
 Interpretation:
-This is a common polymorphism rather than a rare highly penetrant pathogenic allele.
 
-#### TLR2 chr4:154625409 (T>C)
+This represents a common population polymorphism rather than a rare highly penetrant pathogenic variant.
+
+---
+
+**TLR2 chr4:154625409 (T>C)**
+
 Approximate allele frequencies:
 
 African populations:
@@ -377,19 +410,29 @@ European populations:
 - 0.04–0.09
 
 Interpretation:
+
 Moderately common variant, inconsistent with rare monogenic pathogenicity.
 
-#### TICAM1 chr19:4816688 (C>T)
+---
+
+**TICAM1 chr19:4816688 (C>T)**
+
 Observed:
 
-- rare low-frequency signal in GBR
-- absent in selected African populations
+- low-frequency signal in GBR
+- absent in queried African populations
+
+Interpretation:
+
+Rare but detectable population occurrence.
 
 ### Biological interpretation
-These findings suggest that ClinVar pathogenic/conflicting classifications may include a mixture of:
 
-- rare high-impact immunodeficiency variants
+This analysis demonstrates that ClinVar pathogenic/conflicting classifications may represent a heterogeneous mixture of:
+
+- rare high-impact immunodeficiency-associated variants
 - common population polymorphisms
-- potential ancestry-associated immune variants
+- ancestry-influenced immune variants
+- variants requiring normalization-aware technical validation
 
-This highlights the importance of contextual population frequency analysis before interpreting pathogenicity assertions.
+These findings highlight the importance of integrating population frequency context and technical variant harmonization before interpreting pathogenicity assertions in infectious disease genomics.
