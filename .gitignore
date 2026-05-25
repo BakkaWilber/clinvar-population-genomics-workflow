@@ -21,3 +21,9 @@ results/all_candidate_matches*
 
 # Optional OS clutter
 .DS_Store
+
+# Project-generated data and intermediate files
+data/
+tools/
+results/*regions.txt
+results/*.bed

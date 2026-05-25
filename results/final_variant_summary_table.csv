@@ -1,0 +1,58 @@
+Gene,Variant,Clinical Condition,ClinVar Label,ClinVarStars,gnomAD EUR AF,gnomAD AFR AF,YRI_AF,LWK_AF,GWD_AF,ESN_AF,MSL_AF,CEU_AF,GBR_AF,RecoveryStatus
+IRAK4,CT>C,Immunodeficiency 67,Pathogenic,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,C>T,Immunodeficiency 67|not provided|IRAK4-related disorder,Pathogenic,2,0.000602852521687987,9.658569565847298e-05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,AAC>A,Immunodeficiency 67,Pathogenic,0,2.9395337899409152e-05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,G>T,Immunodeficiency 67,Pathogenic,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,A>G,"Immunodeficiency 67|Invasive pneumococcal disease, recurrent isolated",Likely pathogenic,1,2.9400523329315263e-05,2.4121960632960248e-05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+MYD88,T>C,Pyogenic bacterial infections due to MyD88 deficiency,Pathogenic,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,C>T,Immunodeficiency 67|not provided,Conflicting classifications of pathogenicity,0,0.0,4.827419744146753e-05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+MYD88,CGGA>C,Pyogenic bacterial infections due to MyD88 deficiency|not provided,Pathogenic/Likely pathogenic,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,T>C,Immunodeficiency 67,Conflicting classifications of pathogenicity,0,0.0004851228978007762,7.216048491845865e-05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Exact 1000 Genomes match
+IRAK4,C>T,Immunodeficiency 67,Conflicting classifications of pathogenicity,0,0.00010291393454673763,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,A>G,Immunodeficiency 67,Conflicting classifications of pathogenicity,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+MYD88,CGACCGCGCTGAGGCTCCAG>C,Pyogenic bacterial infections due to MyD88 deficiency|MYD88-related disorder,Conflicting classifications of pathogenicity,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,TG>T,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,G>A,Immunodeficiency 67|not provided,Conflicting classifications of pathogenicity,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,G>T,Immunodeficiency 67,Likely pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+TICAM1,C>T,"Herpes simplex encephalitis, susceptibility to, 4|not provided|TICAM1-related disorder",Conflicting classifications of pathogenicity,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.005494505494505495,Exact 1000 Genomes match
+IRAK4,G>T,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,C>T,Immunodeficiency 67,Pathogenic/Likely pathogenic,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,T>A,Immunodeficiency 67|Inborn genetic diseases,Conflicting classifications of pathogenicity,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+TLR2,A>G,"not provided|TLR2-related disorder|Colorectal cancer;Leprosy, susceptibility to, 3;Mycobacterium tuberculosis, susceptibility to",Conflicting classifications of pathogenicity,0,0.0,0.0,0.013888888888888888,0.0,0.008849557522123894,0.0,0.0,0.0,0.0,Exact 1000 Genomes match
+IRAK4,A>G,Immunodeficiency 67,Conflicting classifications of pathogenicity,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Exact 1000 Genomes match
+IRAK4,T>A,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,AG>A,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,ATGCAAGATTGCTCAGGG>A,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,TG>T,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+TLR9,G>C,Esophageal atresia/tracheoesophageal fistula,Likely pathogenic,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,GA>G,Immunodeficiency 67,Pathogenic,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,T>TA,Immunodeficiency 67,Pathogenic,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"Positional overlap, allele mismatch"
+TLR1,A>G,Rheumatoid arthritis,Pathogenic,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Exact 1000 Genomes match
+TLR1,A>G,Rheumatoid arthritis,Pathogenic,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,C>T,Immunodeficiency 67,Pathogenic,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,CT>C,Immunodeficiency 67,Pathogenic/Likely pathogenic,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+MYD88,GTC>G,not provided|Pyogenic bacterial infections due to MyD88 deficiency,Conflicting classifications of pathogenicity,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+MYD88,G>T,Pyogenic bacterial infections due to MyD88 deficiency,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+TICAM1,T>C,"Herpes simplex encephalitis, susceptibility to, 4|not specified",Conflicting classifications of pathogenicity,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,C>G,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+MYD88,G>A,Pyogenic bacterial infections due to MyD88 deficiency,Likely pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,G>T,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,TTTTTGCTCCTGCGAGTC>T,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,CA>C,Immunodeficiency 67,Pathogenic/Likely pathogenic,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,CT>C,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,G>T,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+TICAM1,C>T,"Herpes simplex encephalitis, susceptibility to, 4|not specified",Conflicting classifications of pathogenicity,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,GA>G,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+MYD88,CTG>C,Pyogenic bacterial infections due to MyD88 deficiency,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,G>A,Congenital dyserythropoietic anemia,Likely pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,C>T,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,A>ATGAATTTT,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,CTG>C,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,A>T,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,T>TA,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+TLR2,T>C,TLR2-related disorder|COVID-19–associated multisystem inflammatory syndrome in adults,Conflicting classifications of pathogenicity,0,0.0,0.0,0.06944444444444445,0.06060606060606061,0.03982300884955752,0.045454545454545456,0.052941176470588235,0.08585858585858586,0.04395604395604396,Exact 1000 Genomes match
+TLR2,T>C,TLR2-related disorder|COVID-19–associated multisystem inflammatory syndrome in adults,Conflicting classifications of pathogenicity,0,0.0,0.0,0.6203703703703703,0.702020202020202,0.6769911504424779,0.6060606060606061,0.6176470588235294,0.46464646464646464,0.41208791208791207,Exact 1000 Genomes match
+IRAK4,TTT>GGGGTACATATTAGCATTTTGTACCATTATTATTGGTGCTAAAGTTTGATCACTTGGTGAAGGAAGTGTACTTCAGATTTCCTCATTAAAAATGTACCCTTCTCTTTCATACTTCACAAGTAATTTGTGTACAATACTTTTTCTCTATCTATTGAGGGGGTCTTGCTCTGTCACTCAGGCTGGAGTGCAGTGGCATGATCATGGCTCACTGCAGCCTTGACTTCCTGGGCTCAGGTGATCCTCCCACCTCAACCTCCCAAGTAGCTGGGACTACAGGCGTGCACTACCACACCCAGCTAATTTTTTGTAGTGATGGGGTTTTAC,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,CCT>C,Immunodeficiency 67,Pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,G>A,Immunodeficiency 67,Likely pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
+IRAK4,A>C,Immunodeficiency 67,Likely pathogenic,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Not recovered in 1000 Genomes
